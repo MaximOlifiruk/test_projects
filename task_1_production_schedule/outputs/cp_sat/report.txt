@@ -1,0 +1,12 @@
+CP-SAT scheduler report
+
+Metrics:
+Lateness penalty: 0
+Setup changes: 7
+Total objective: 7
+
+Validation:
+No validation errors.
+
+Tardy orders:
+No tardy orders.
